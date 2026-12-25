@@ -13,4 +13,7 @@ ext {
     androidxJunitVersion = '1.1.5'
     androidxEspressoCoreVersion = '3.5.1'
     cordovaAndroidVersion = '10.1.1'
+    // Override @capacitor-community/admob default (22.4.0, sunset 2026-06-30).
+    playServicesAdsVersion = '25.6.0'
+    kotlin_version = '2.3.0'
 }

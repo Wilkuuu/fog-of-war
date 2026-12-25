@@ -70,6 +70,7 @@ Workflow: `.github/workflows/build-android.yml` builds debug APK, release APK, a
 | AdMob service | `src/app/services/ads.service.ts` |
 | Play Billing | `src/app/services/billing.service.ts` |
 | AdMob App ID meta-data | `android/app/src/main/AndroidManifest.xml` |
+| Google Mobile Ads SDK version | `playServicesAdsVersion` in `android/variables.gradle` |
 | UI (subscribe / restore) | Home side menu |
 
 Default build uses **Google test ad units**. Subscriptions only work on a device/build linked to Play Console with published (or draft active) products.
